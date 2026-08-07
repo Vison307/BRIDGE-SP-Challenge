@@ -1,0 +1,9 @@
+#!/bin/bash
+
+bash scripts/predict_test_rna_per_protein_best_ckpt_triple_branch_he_features_as_token_random_aug_with_alignment.sh
+
+bash scripts/predict_test_rna_per_protein_best_ckpt_from_metrics_csv.sh
+
+bash scripts/predict_test_rna_per_protein_best_ckpt_from_metrics_csv_ema_v2.sh
+
+bash scripts/merge_results.py
